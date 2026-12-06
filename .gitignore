@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate*
+/gcp/*/.terraform.lock.hcl
+
+AGENTS.md
+CLAUDE.md
+.claude/
+.codex/
+tasks/
+graphify-out/
+.codegraph/
