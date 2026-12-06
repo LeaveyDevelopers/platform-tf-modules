@@ -18,3 +18,7 @@ source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/
 Releases use Semantic Versioning tags in the form `vX.Y.Z`. Published tags are immutable. Publish a new tag for every release and update consumers deliberately.
 
 See [docs/adoption.md](docs/adoption.md) for the module calls and state moves for the two existing configurations.
+
+## Upgrading
+
+A consumer pinned to a tag keeps that version until its `ref` changes. To upgrade, change `?ref=` in the module source, run `terraform init -upgrade`, and review the plan before applying.
