@@ -2,11 +2,11 @@
 
 Creates a Docker repository and optional IAM member grants. Set `create_repository = false` to manage grants on an existing repository.
 
-Requires Terraform >= 1.10 and Google provider ~> 7.0. Configure the Google provider in the calling root module.
+Requires Terraform >= 1.10 and Google provider ~> 8.0. Configure the Google provider in the calling root module.
 
 ```hcl
 module "registry" {
-  source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/registry?ref=v1.0.0"
+  source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/registry?ref=v2.0.0"
 
   project_id    = var.project_id
   location      = var.region

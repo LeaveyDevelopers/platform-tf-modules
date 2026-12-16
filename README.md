@@ -1,6 +1,6 @@
 # Platform Terraform modules
 
-Reusable Google Cloud modules for Terraform 1.10 or later and the Google provider 7.x. Configure the provider and state backend in your root configuration.
+Reusable Google Cloud modules for Terraform 1.10 or later and the Google provider 8.x. Configure the provider and state backend in your root configuration.
 
 | Module | Manages |
 | --- | --- |
@@ -12,7 +12,7 @@ Reusable Google Cloud modules for Terraform 1.10 or later and the Google provide
 Pin each module to an exact release tag. For example, use this source for the registry module.
 
 ```hcl
-source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/registry?ref=v1.0.0"
+source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/registry?ref=v2.0.0"
 ```
 
 Releases use Semantic Versioning tags in the form `vX.Y.Z`. Published tags are immutable. Publish a new tag for every release and update consumers deliberately.
@@ -22,3 +22,7 @@ See [docs/adoption.md](docs/adoption.md) for the module calls and state moves fo
 ## Upgrading
 
 A consumer pinned to a tag keeps that version until its `ref` changes. To upgrade, change `?ref=` in the module source, run `terraform init -upgrade`, and review the plan before applying.
+
+### From 1.x to 2.0
+
+Version 2.0.0 requires the Google provider 8.x. Inputs, outputs, and resources are unchanged. Set the provider constraint of the root configuration to `~> 8.0` and change the `ref` of all its modules in the same change. Configurations that stay on the provider 7.x keep using `v1.0.1`.
