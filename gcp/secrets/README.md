@@ -2,11 +2,11 @@
 
 Creates Secret Manager secret containers with automatic or explicitly located replication and optional accessor IAM grants. Each secret retains Terraform `prevent_destroy = true`. Secret values are provisioned outside this module.
 
-Requires Terraform >= 1.10 and Google provider ~> 7.0. Configure the Google provider in the calling root module.
+Requires Terraform >= 1.10 and Google provider ~> 8.0. Configure the Google provider in the calling root module.
 
 ```hcl
 module "secrets" {
-  source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/secrets?ref=v1.0.0"
+  source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/secrets?ref=v2.0.0"
 
   project_id = var.project_id
   secrets = {

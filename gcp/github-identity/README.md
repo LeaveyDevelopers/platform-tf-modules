@@ -4,7 +4,7 @@ Creates one workload identity pool and one GitHub Actions OIDC provider. Supply 
 
 ```hcl
 module "github_identity" {
-  source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/github-identity?ref=v1.0.0"
+  source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/github-identity?ref=v2.0.0"
 
   project_id        = "example-project"
   pool_id           = "example-pool"

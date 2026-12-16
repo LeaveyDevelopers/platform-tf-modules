@@ -4,7 +4,7 @@ Enables project APIs and creates a Terraform state bucket with versioning, unifo
 
 ```hcl
 module "bootstrap" {
-  source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/bootstrap?ref=v1.0.0"
+  source = "git::https://github.com/LeaveyDevelopers/platform-tf-modules.git//gcp/bootstrap?ref=v2.0.0"
 
   project_id  = "example-project"
   services    = ["storage.googleapis.com", "billingbudgets.googleapis.com"]
